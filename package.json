@@ -1,0 +1,25 @@
+{
+  "name": "ectsify",
+  "version": "1.0.0",
+  "description": "score to ects",
+  "keywords": [
+    "npm",
+    "package",
+    "ects"
+  ],
+  "homepage": "https://github.com/SerhiiZavadskyi/ectsify#readme",
+  "bugs": {
+    "url": "https://github.com/SerhiiZavadskyi/ectsify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SerhiiZavadskyi/ectsify.git"
+  },
+  "license": "ISC",
+  "author": "Serhii Zavadskyi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
